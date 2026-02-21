@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Ayla Store - Toko Camilan Premium Sidoarjo. Aneka kerupuk dan keripik berkualitas dengan harga terjangkau. Pesan sekarang!">
+  <meta name="keywords" content="camilan, kerupuk, keripik, snack, sidoarjo, ayla store, makanan ringan">
+  <meta name="author" content="M. Aditya Risky">
+  <title>Ayla Store | Camilan Premium Sidoarjo</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Favicon SVG -->
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='45' fill='%231a1a2e'/%3E%3Ctext x='50' y='60' font-family='serif' font-size='40' font-weight='bold' fill='%23d4a373' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+</head>
+
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#beranda" class="nav-logo">
+        <img src="images/logo.png" alt="Ayla Store Logo" class="logo-img">
+        <span class="nav-logo-text">Ayla Store</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#beranda" class="active">Beranda</a></li>
+        <li><a href="#tentang">Tentang</a></li>
+        <li><a href="#produk">Produk</a></li>
+        <li><a href="#layanan">Layanan</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+        <li>
+          <button class="nav-cart-btn" id="cartBtn" onclick="toggleCart()">
+            <i class="fas fa-shopping-bag"></i> Keranjang
+            <span class="cart-count" id="cartCount">0</span>
+          </button>
+        </li>
+      </ul>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" onclick="toggleMobileMenu()">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="beranda">
+    <div class="hero-particles" id="particles"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badges">
+          <span class="badge"><i class="fas fa-star"></i> Premium Quality</span>
+          <span class="badge"><i class="fas fa-truck"></i> Free Ongkir*</span>
+          <span class="badge"><i class="fas fa-shield-halved"></i> 100% Halal</span>
+        </div>
+        <h1>Camilan Premium <br>untuk <span>Kebahagiaan</span> <br>Setiap Momen</h1>
+        <p>Nikmati kelezatan aneka camilan pilihan dari Ayla Store. Dibuat dengan bahan berkualitas, renyah sempurna,
+          dan pastinya bikin nagih! Langsung dari Sidoarjo untuk seluruh Indonesia.</p>
+        <div class="hero-btns">
+          <a href="#produk" class="btn btn-primary">
+            <i class="fas fa-shopping-bag"></i> Belanja Sekarang
+          </a>
+          <a href="https://wa.me/6289514830908?text=Halo%20Ayla%20Store!%20%F0%9F%91%8B%20Saya%20ingin%20bertanya%20tentang%20produk%20camilan%20Anda."
+            class="btn btn-secondary" target="_blank">
+            <i class="fab fa-whatsapp"></i> Chat WhatsApp
+          </a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="hero-image-wrapper">
+          <img src="images/product-kripik-usus.jpg" alt="Aneka Camilan Ayla Store">
+          <div class="hero-floating-card card-1">
+            <div class="card-icon">🔥</div>
+            <div class="card-text">Best Seller</div>
+            <div class="card-value">500+ Terjual</div>
+          </div>
+          <div class="hero-floating-card card-2">
+            <div class="card-icon">⭐</div>
+            <div class="card-text">Rating</div>
+            <div class="card-value">4.9/5.0</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section class="section about" id="tentang">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image reveal">
+          <div class="about-image-main">
+            <img src="images/product-tempe-sagu.jpg" alt="Produk Ayla Store">
+          </div>
+          <div class="about-stats">
+            <div class="stat-card">
+              <div class="stat-number">500+</div>
+              <div class="stat-label">Pelanggan Puas</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">9</div>
+              <div class="stat-label">Varian Produk</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">100%</div>
+              <div class="stat-label">Halal & Higienis</div>
+            </div>
+          </div>
+        </div>
+        <div class="about-content reveal">
+          <h2>Kenapa Harus <span>Ayla Store</span>?</h2>
+          <p>Ayla Store didirikan oleh <strong>M. Aditya Risky</strong> yang bertempat tinggal di <strong>Sidoarjo, Jawa
+              Timur</strong>. Berawal dari kecintaan terhadap camilan tradisional Indonesia, Ayla Store hadir untuk
+            menghadirkan aneka kerupuk dan keripik berkualitas tinggi dengan cita rasa yang autentik.</p>
+          <p>Setiap produk kami dibuat dengan bahan pilihan, diproses secara higienis, dan dikemas dengan standar
+            terbaik untuk menjaga kerenyahan dan kelezatannya hingga sampai di tangan Anda.</p>
+          <div class="about-features">
+            <div class="about-feature">
+              <i class="fas fa-leaf"></i>
+              <span>Bahan Alami</span>
+            </div>
+            <div class="about-feature">
+              <i class="fas fa-certificate"></i>
+              <span>Bersertifikat PIRT</span>
+            </div>
+            <div class="about-feature">
+              <i class="fas fa-truck-fast"></i>
+              <span>Pengiriman Cepat</span>
+            </div>
+            <div class="about-feature">
+              <i class="fas fa-hand-holding-heart"></i>
+              <span>Harga Terjangkau</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PRODUCTS ========== -->
+  <section class="section products" id="produk">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge">Koleksi Kami</span>
+        <h2>Aneka <span>Camilan</span> Pilihan</h2>
+        <p>Temukan camilan favorit Anda dengan harga terjangkau. Semua produk hanya Rp 13.000 per kemasan!</p>
+      </div>
+
+      <div class="products-grid">
+        <!-- Product 1: Kripik Usus -->
+        <div class="product-card reveal" data-product="1">
+          <span class="product-card-badge">Best Seller</span>
+          <div class="product-image">
+            <img src="images/product-kripik-usus.jpg" alt="Kripik Usus">
+            <div class="product-overlay">
+              <button class="product-quick-view" onclick="addToCart(1)">
+                <i class="fas fa-cart-plus"></i> Tambah ke Keranjang
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-category">Keripik</div>
+            <h3 class="product-name">Kripik Usus</h3>
+            <p class="product-desc">Kripik usus ayam renyah dan gurih Cap Dua Bersaudara. Cocok untuk teman makan atau
+              camilan sehari-hari.</p>
+            <div class="product-meta">
+              <span><i class="fas fa-weight-hanging"></i> 200g</span>
+              <span><i class="fas fa-fire"></i> Gurih</span>
+              <span><i class="fas fa-star" style="color: var(--accent)"></i> 4.9</span>
+            </div>
+            <div class="product-bottom">
+              <div class="product-price">Rp 13.000 <small>/pack</small></div>
+              <button class="btn-add-cart" onclick="addToCart(1)">
+                <i class="fas fa-plus"></i> Beli
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 2: Tempe Sagu -->
+        <div class="product-card reveal" data-product="2">
+          <span class="product-card-badge" style="background: #27ae60;">Sehat</span>
+          <div class="product-image">
+            <img src="images/product-tempe-sagu.jpg" alt="Tempe Sagu">
+            <div class="product-overlay">
+              <button class="product-quick-view" onclick="addToCart(2)">
+                <i class="fas fa-cart-plus"></i> Tambah ke Keranjang
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-category">Keripik</div>
+            <h3 class="product-name">Tempe Sagu</h3>
+            <p class="product-desc">Keripik tempe sagu renyah dan gurih Dua Bersaudara. Terbuat dari tempe pilihan
+              dengan tepung sagu berkualitas.</p>
+            <div class="product-meta">
+              <span><i class="fas fa-weight-hanging"></i> 2000g</span>
+              <span><i class="fas fa-seedling"></i> Alami</span>
+              <span><i class="fas fa-star" style="color: var(--accent)"></i> 4.8</span>
+            </div>
+            <div class="product-bottom">
+              <div class="product-price">Rp 13.000 <small>/pack</small></div>
+              <button class="btn-add-cart" onclick="addToCart(2)">
+                <i class="fas fa-plus"></i> Beli
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 3: Krupuk Ikan -->
+        <div class="product-card reveal" data-product="3">
+          <span class="product-card-badge" style="background: #2980b9;">🐟 Ikan</span>
+          <div class="product-image">
+            <img src="images/product-2.jpg" alt="Krupuk Ikan">
+            <div class="product-overlay">
+              <button class="product-quick-view" onclick="addToCart(3)">
+                <i class="fas fa-cart-plus"></i> Tambah ke Keranjang
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-category">Kerupuk</div>
+            <h3 class="product-name">Krupuk Ikan</h3>
+            <p class="product-desc">Krupuk ikan asli dengan cita rasa laut yang gurih. Renyah sempurna, cocok untuk
+              teman makan.</p>
+            <div class="product-meta">
+              <span><i class="fas fa-weight-hanging"></i> 200g</span>
+              <span><i class="fas fa-fish"></i> Ikan</span>
+              <span><i class="fas fa-star" style="color: var(--accent)"></i> 4.9</span>
+            </div>
+            <div class="product-bottom">
+              <div class="product-price">Rp 13.000 <small>/pack</small></div>
+              <button class="btn-add-cart" onclick="addToCart(3)">
+                <i class="fas fa-plus"></i> Beli
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 4: Aneka Camilan Pedas -->
+        <div class="product-card reveal" data-product="4">
+          <span class="product-card-badge" style="background: #e74c3c;">Pedas 🔥</span>
+          <div class="product-image">
+            <img src="images/product-aneka-camilan-pedas.jpg" alt="Aneka Camilan Pedas">
+            <div class="product-overlay">
+              <button class="product-quick-view" onclick="addToCart(4)">
+                <i class="fas fa-cart-plus"></i> Tambah ke Keranjang
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-category">Camilan Pedas</div>
+            <h3 class="product-name">Aneka Camilan Pedas</h3>
+            <p class="product-desc">Aneka camilan pedas Dua Bersaudara dengan bumbu balado yang bikin nagih. Enak dan
+              gurih!</p>
+            <div class="product-meta">
+              <span><i class="fas fa-weight-hanging"></i> 200g</span>
+              <span><i class="fas fa-pepper-hot"></i> Pedas</span>
+              <span><i class="fas fa-star" style="color: var(--accent)"></i> 4.9</span>
+            </div>
+            <div class="product-bottom">
+              <div class="product-price">Rp 13.000 <small>/pack</small></div>
+              <button class="btn-add-cart" onclick="addToCart(4)">
+                <i class="fas fa-plus"></i> Beli
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 5: Aneka Camilan Pastel -->
+        <div class="product-card reveal" data-product="5">
+          <span class="product-card-badge" style="background: #f39c12;">Baru ✨</span>
+          <div class="product-image">
+            <img src="images/product-aneka-camilan-pastel.jpg" alt="Aneka Camilan Pastel">
+            <div class="product-overlay">
+              <button class="product-quick-view" onclick="addToCart(5)">
+                <i class="fas fa-cart-plus"></i> Tambah ke Keranjang
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-category">Camilan</div>
+            <h3 class="product-name">Aneka Camilan Pastel</h3>
+            <p class="product-desc">Aneka camilan pastel gurih Dua Bersaudara. Renyah di luar, lembut di dalam. Enak dan
+              gurih!</p>
+            <div class="product-meta">
+              <span><i class="fas fa-weight-hanging"></i> 200g</span>
+              <span><i class="fas fa-cookie-bite"></i> Gurih</span>
+              <span><i class="fas fa-star" style="color: var(--accent)"></i> 4.8</span>
+            </div>
+            <div class="product-bottom">
+              <div class="product-price">Rp 13.000 <small>/pack</small></div>
+              <button class="btn-add-cart" onclick="addToCart(5)">
+                <i class="fas fa-plus"></i> Beli
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 6: Aneka Camilan Gulung -->
+        <div class="product-card reveal" data-product="6">
+          <span class="product-card-badge" style="background: #8e44ad;">Unik 🌀</span>
+          <div class="product-image">
+            <img src="images/product-camilan-gulung.jpg" alt="Aneka Camilan Gulung">
+            <div class="product-overlay">
+              <button class="product-quick-view" onclick="addToCart(6)">
+                <i class="fas fa-cart-plus"></i> Tambah ke Keranjang
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-category">Camilan</div>
+            <h3 class="product-name">Aneka Camilan Gulung</h3>
+            <p class="product-desc">Aneka camilan gulung renyah Dua Bersaudara. Bentuk unik dengan rasa gurih yang bikin
+              nagih!</p>
+            <div class="product-meta">
+              <span><i class="fas fa-weight-hanging"></i> 200g</span>
+              <span><i class="fas fa-cookie-bite"></i> Gurih</span>
+              <span><i class="fas fa-star" style="color: var(--accent)"></i> 4.8</span>
+            </div>
+            <div class="product-bottom">
+              <div class="product-price">Rp 13.000 <small>/pack</small></div>
+              <button class="btn-add-cart" onclick="addToCart(6)">
+                <i class="fas fa-plus"></i> Beli
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 7: Keripik Balado -->
+        <div class="product-card reveal" data-product="7">
+          <span class="product-card-badge" style="background: #e74c3c;">Pedas 🌶️</span>
+          <div class="product-image">
+            <img src="images/product-keripik-balado.jpg" alt="Keripik Balado">
+            <div class="product-overlay">
+              <button class="product-quick-view" onclick="addToCart(7)">
+                <i class="fas fa-cart-plus"></i> Tambah ke Keranjang
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-category">Camilan Pedas</div>
+            <h3 class="product-name">Keripik Balado</h3>
+            <p class="product-desc">Keripik singkong balado pedas gurih Dua Bersaudara. Renyah dengan bumbu balado yang
+              meresap sempurna!</p>
+            <div class="product-meta">
+              <span><i class="fas fa-weight-hanging"></i> 200g</span>
+              <span><i class="fas fa-pepper-hot"></i> Pedas</span>
+              <span><i class="fas fa-star" style="color: var(--accent)"></i> 4.9</span>
+            </div>
+            <div class="product-bottom">
+              <div class="product-price">Rp 13.000 <small>/pack</small></div>
+              <button class="btn-add-cart" onclick="addToCart(7)">
+                <i class="fas fa-plus"></i> Beli
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 8: Kerupuk Warna-Warni -->
+        <div class="product-card reveal" data-product="8">
+          <span class="product-card-badge" style="background: #1abc9c;">Colorful 🌈</span>
+          <div class="product-image">
+            <img src="images/product-kerupuk-warna-warni.jpg" alt="Kerupuk Warna-Warni">
+            <div class="product-overlay">
+              <button class="product-quick-view" onclick="addToCart(8)">
+                <i class="fas fa-cart-plus"></i> Tambah ke Keranjang
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-category">Kerupuk</div>
+            <h3 class="product-name">Kerupuk Warna-Warni</h3>
+            <p class="product-desc">Kerupuk warna-warni aneka bentuk Dua Bersaudara. Favorit anak-anak dan keluarga,
+              enak dan gurih!</p>
+            <div class="product-meta">
+              <span><i class="fas fa-weight-hanging"></i> 200g</span>
+              <span><i class="fas fa-palette"></i> Mix Rasa</span>
+              <span><i class="fas fa-star" style="color: var(--accent)"></i> 4.7</span>
+            </div>
+            <div class="product-bottom">
+              <div class="product-price">Rp 13.000 <small>/pack</small></div>
+              <button class="btn-add-cart" onclick="addToCart(8)">
+                <i class="fas fa-plus"></i> Beli
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 9: Kerupuk Bulat -->
+        <div class="product-card reveal" data-product="9">
+          <span class="product-card-badge" style="background: #95a5a6;">Klasik ⭕</span>
+          <div class="product-image">
+            <img src="images/product-kerupuk-bulat.jpg" alt="Kerupuk Bulat">
+            <div class="product-overlay">
+              <button class="product-quick-view" onclick="addToCart(9)">
+                <i class="fas fa-cart-plus"></i> Tambah ke Keranjang
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-category">Kerupuk</div>
+            <h3 class="product-name">Kerupuk Bulat</h3>
+            <p class="product-desc">Kerupuk bulat putih Dua Bersaudara. Renyah dan ringan, cocok untuk camilan
+              sehari-hari!</p>
+            <div class="product-meta">
+              <span><i class="fas fa-weight-hanging"></i> 200g</span>
+              <span><i class="fas fa-fire"></i> Gurih</span>
+              <span><i class="fas fa-star" style="color: var(--accent)"></i> 4.8</span>
+            </div>
+            <div class="product-bottom">
+              <div class="product-price">Rp 13.000 <small>/pack</small></div>
+              <button class="btn-add-cart" onclick="addToCart(9)">
+                <i class="fas fa-plus"></i> Beli
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== WHY US ========== -->
+  <section class="section why-us">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge">Keunggulan</span>
+        <h2>Kenapa Belanja di <span>Ayla Store</span>?</h2>
+        <p>Kami berkomitmen memberikan pengalaman belanja terbaik untuk Anda</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-card reveal">
+          <div class="why-card-icon">🏆</div>
+          <h3>Kualitas Terjamin</h3>
+          <p>Semua produk dibuat dari bahan berkualitas tinggi dan diproses secara higienis dengan standar PIRT.</p>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-card-icon">💰</div>
+          <h3>Harga Terjangkau</h3>
+          <p>Hanya Rp 13.000 per kemasan! Camilan premium dengan harga yang ramah di kantong.</p>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-card-icon">🚚</div>
+          <h3>Pengiriman Cepat</h3>
+          <p>Didukung JNT, JNE, dan opsi COD untuk kemudahan pengiriman ke seluruh Indonesia.</p>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-card-icon">💬</div>
+          <h3>Layanan Responsif</h3>
+          <p>Tim kami siap melayani pertanyaan dan pesanan Anda melalui WhatsApp 24/7.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CUSTOMER SERVICE ========== -->
+  <section class="section customer-service" id="layanan">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge">Layanan Pelanggan</span>
+        <h2>Kami <span>Mendengar</span> Anda</h2>
+        <p>Kirimkan kritik, saran, atau pesan Anda. Kepuasan pelanggan adalah prioritas utama kami!</p>
+      </div>
+
+      <div class="cs-grid">
+        <div class="cs-info reveal">
+          <h3>Hubungi Kami</h3>
+          <p>Jangan ragu untuk menghubungi kami kapan saja. Tim Ayla Store selalu siap membantu Anda dengan sepenuh
+            hati. Kami sangat menghargai setiap masukan dari pelanggan untuk terus meningkatkan kualitas produk dan
+            layanan kami.</p>
+
+          <div class="cs-contact-list">
+            <a href="https://wa.me/6289514830908?text=Halo%20Ayla%20Store!%20%F0%9F%91%8B%20Saya%20ingin%20bertanya%20tentang%20produk%20Anda."
+              class="cs-contact-item" target="_blank">
+              <div class="cs-contact-icon"><i class="fab fa-whatsapp" style="color: #25D366;"></i></div>
+              <div class="cs-contact-text">
+                <h4>WhatsApp</h4>
+                <p>089514830908</p>
+              </div>
+            </a>
+
+            <a href="tel:089514830908" class="cs-contact-item">
+              <div class="cs-contact-icon"><i class="fas fa-phone" style="color: var(--primary);"></i></div>
+              <div class="cs-contact-text">
+                <h4>Telepon</h4>
+                <p>089514830908</p>
+              </div>
+            </a>
+
+            <a href="mailto:adityariskiferdiansyah@gmail.com" class="cs-contact-item">
+              <div class="cs-contact-icon"><i class="fas fa-envelope" style="color: var(--accent);"></i></div>
+              <div class="cs-contact-text">
+                <h4>Email</h4>
+                <p>adityariskiferdiansyah@gmail.com</p>
+              </div>
+            </a>
+
+            <div class="cs-contact-item">
+              <div class="cs-contact-icon"><i class="fas fa-map-marker-alt" style="color: var(--secondary);"></i></div>
+              <div class="cs-contact-text">
+                <h4>Alamat</h4>
+                <p>Sidoarjo, Jawa Timur, Indonesia</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cs-form-wrapper reveal">
+          <h3>Kirim Pesan</h3>
+          <form id="csForm" onsubmit="submitCSForm(event)">
+            <div class="form-group">
+              <label for="csName"><i class="fas fa-user"></i> Nama Lengkap</label>
+              <input type="text" id="csName" placeholder="Masukkan nama Anda" required>
+            </div>
+            <div class="form-group">
+              <label for="csEmail"><i class="fas fa-envelope"></i> Email</label>
+              <input type="email" id="csEmail" placeholder="Masukkan email Anda" required>
+            </div>
+            <div class="form-group">
+              <label for="csType"><i class="fas fa-tag"></i> Jenis Pesan</label>
+              <select id="csType" required>
+                <option value="">-- Pilih Jenis Pesan --</option>
+                <option value="Kritik">Kritik</option>
+                <option value="Saran">Saran</option>
+                <option value="Pesan">Pesan / Pertanyaan</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="csMessage"><i class="fas fa-comment-dots"></i> Pesan</label>
+              <textarea id="csMessage" placeholder="Tulis pesan Anda di sini..." required></textarea>
+            </div>
+            <button type="submit" class="btn-submit">
+              <i class="fab fa-whatsapp"></i> Kirim via WhatsApp
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" id="kontak">
+    <div class="container">
+      <div class="footer-thanks reveal">
+        <h3>✨ Terima Kasih Pelanggan Setia! ✨</h3>
+        <p>Terima kasih telah mempercayakan Ayla Store sebagai pilihan camilan Anda. Setiap pesanan yang Anda lakukan
+          adalah bentuk dukungan yang sangat berarti bagi kami. Kami berjanji untuk terus menghadirkan camilan terbaik
+          dengan cinta dan dedikasi penuh. Bersama Ayla Store, setiap momen jadi lebih istimewa! 🧡</p>
+      </div>
+
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#beranda" class="nav-logo">
+            <img src="images/logo.png" alt="Ayla Store Logo" class="logo-img">
+            <span class="nav-logo-text">Ayla Store</span>
+          </a>
+          <p>Toko camilan premium dari Sidoarjo. Menghadirkan aneka kerupuk dan keripik berkualitas tinggi dengan harga
+            terjangkau untuk seluruh Indonesia.</p>
+          <div class="footer-social">
+            <a href="https://wa.me/6289514830908?text=Halo%20Ayla%20Store!%20%F0%9F%91%8B" target="_blank"
+              title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="mailto:adityariskiferdiansyah@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+            <a href="tel:089514830908" title="Telepon"><i class="fas fa-phone"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Menu</h4>
+          <ul>
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#tentang">Tentang Kami</a></li>
+            <li><a href="#produk">Produk</a></li>
+            <li><a href="#layanan">Layanan</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Produk</h4>
+          <ul>
+            <li><a href="#produk">Kripik Usus</a></li>
+            <li><a href="#produk">Tempe Sagu</a></li>
+            <li><a href="#produk">Krupuk Ikan</a></li>
+            <li><a href="#produk">Krupuk Seblak</a></li>
+            <li><a href="#produk">Aneka Camilan Pastel</a></li>
+            <li><a href="#produk">Aneka Camilan Gulung</a></li>
+            <li><a href="#produk">Keripik Balado</a></li>
+            <li><a href="#produk">Kerupuk Warna-Warni</a></li>
+            <li><a href="#produk">Kerupuk Bulat</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Hubungi Kami</h4>
+          <div class="footer-contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>Sidoarjo, Jawa Timur, Indonesia</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-phone"></i>
+            <a href="tel:089514830908">089514830908</a>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fab fa-whatsapp"></i>
+            <a href="https://wa.me/6289514830908?text=Halo%20Ayla%20Store!%20%F0%9F%91%8B"
+              target="_blank">089514830908</a>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-envelope"></i>
+            <a href="mailto:adityariskiferdiansyah@gmail.com">adityariskiferdiansyah@gmail.com</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Ayla Store by M. Aditya Risky. All Rights Reserved. | Made with ❤️ from Sidoarjo</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== CART SIDEBAR ========== -->
+  <div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+  <aside class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h3><i class="fas fa-shopping-bag"></i> Keranjang Belanja</h3>
+      <button class="cart-close" onclick="toggleCart()"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <div class="cart-empty" id="cartEmpty">
+        <i class="fas fa-shopping-cart"></i>
+        <p>Keranjang Anda masih kosong</p>
+        <p style="font-size: 0.85rem; margin-top: 8px;">Yuk mulai belanja camilan favorit!</p>
+      </div>
+    </div>
+    <div class="cart-footer" id="cartFooter" style="display: none;">
+      <div class="cart-total">
+        <span>Total Belanja:</span>
+        <strong id="cartTotal">Rp 0</strong>
+      </div>
+      <button class="btn-checkout" onclick="openCheckout()">
+        <i class="fas fa-credit-card"></i> Checkout Sekarang
+      </button>
+    </div>
+  </aside>
+
+  <!-- ========== CHECKOUT MODAL ========== -->
+  <div class="modal-overlay" id="checkoutModal">
+    <div class="checkout-modal">
+      <h2>📋 Checkout</h2>
+      <p class="checkout-subtitle">Lengkapi data pemesanan Anda</p>
+
+      <!-- Customer Info -->
+      <div class="checkout-section">
+        <h4><i class="fas fa-user"></i> Data Pemesan</h4>
+        <div class="form-group">
+          <label for="checkName">Nama Lengkap</label>
+          <input type="text" id="checkName" placeholder="Masukkan nama lengkap" required>
+        </div>
+        <div class="form-group">
+          <label for="checkPhone">Nomor HP / WhatsApp</label>
+          <input type="tel" id="checkPhone" placeholder="Contoh: 08123456789" required>
+        </div>
+        <div class="form-group">
+          <label for="checkAddress">Alamat Lengkap</label>
+          <textarea id="checkAddress" placeholder="Masukkan alamat lengkap pengiriman" required
+            style="min-height: 80px;"></textarea>
+        </div>
+      </div>
+
+      <!-- Shipping -->
+      <div class="checkout-section">
+        <h4><i class="fas fa-truck"></i> Metode Pengiriman</h4>
+        <div class="checkout-option" onclick="selectOption(this, 'shipping')">
+          <input type="radio" name="shipping" value="JNT" id="shipJNT">
+          <label for="shipJNT">
+            <strong>J&T Express</strong>
+            <div class="option-detail">Estimasi 2-4 hari kerja</div>
+          </label>
+        </div>
+        <div class="checkout-option" onclick="selectOption(this, 'shipping')">
+          <input type="radio" name="shipping" value="JNE" id="shipJNE">
+          <label for="shipJNE">
+            <strong>JNE</strong>
+            <div class="option-detail">Estimasi 2-5 hari kerja</div>
+          </label>
+        </div>
+        <div class="checkout-option" onclick="selectOption(this, 'shipping')">
+          <input type="radio" name="shipping" value="COD" id="shipCOD">
+          <label for="shipCOD">
+            <strong>COD (Bayar di Tempat)</strong>
+            <div class="option-detail">Khusus area Sidoarjo & sekitarnya</div>
+          </label>
+        </div>
+      </div>
+
+      <!-- Payment -->
+      <div class="checkout-section">
+        <h4><i class="fas fa-credit-card"></i> Metode Pembayaran</h4>
+        <div class="checkout-option" onclick="selectOption(this, 'payment')">
+          <input type="radio" name="payment" value="Transfer Bank" id="payTransfer">
+          <label for="payTransfer">
+            <strong>Transfer Bank</strong>
+            <div class="option-detail">BCA, Mandiri, SeaBank</div>
+          </label>
+        </div>
+        <div class="checkout-option" onclick="selectOption(this, 'payment')">
+          <input type="radio" name="payment" value="Gopay" id="payGopay">
+          <label for="payGopay">
+            <strong>Gopay</strong>
+            <div class="option-detail">Bayar melalui Gopay</div>
+          </label>
+        </div>
+        <div class="checkout-option" onclick="selectOption(this, 'payment')">
+          <input type="radio" name="payment" value="COD" id="payCOD">
+          <label for="payCOD">
+            <strong>COD (Bayar di Tempat)</strong>
+            <div class="option-detail">Bayar saat barang diterima</div>
+          </label>
+        </div>
+
+        <!-- Bank Details -->
+        <div class="bank-details" id="bankDetails">
+          <h4 style="margin-bottom: 12px; font-size: 0.95rem; color: var(--primary);">💳 Rekening Pembayaran:</h4>
+          <div class="bank-detail-row">
+            <span class="bank-name">Bank BCA</span>
+            <span class="bank-number" onclick="copyToClipboard('6750849961', this)" title="Klik untuk copy">6750849961
+              <span class="copy-tooltip">✓ Tersalin</span></span>
+          </div>
+          <div class="bank-detail-row">
+            <span class="bank-name">a.n.</span>
+            <span style="color: var(--cream);">Aditya Rizky Ferdian</span>
+          </div>
+          <div class="bank-detail-row"
+            style="margin-top: 8px; border-top: 1px solid rgba(212, 163, 115, 0.2); padding-top: 12px;">
+            <span class="bank-name">Bank Mandiri</span>
+            <span class="bank-number" onclick="copyToClipboard('1300026357254', this)"
+              title="Klik untuk copy">1300026357254 <span class="copy-tooltip">✓ Tersalin</span></span>
+          </div>
+          <div class="bank-detail-row">
+            <span class="bank-name">a.n.</span>
+            <span style="color: var(--cream);">Aditya Rizky Ferdian</span>
+          </div>
+          <div class="bank-detail-row"
+            style="margin-top: 8px; border-top: 1px solid rgba(212, 163, 115, 0.2); padding-top: 12px;">
+            <span class="bank-name">Bank SeaBank</span>
+            <span class="bank-number" onclick="copyToClipboard('901142340654', this)"
+              title="Klik untuk copy">901142340654 <span class="copy-tooltip">✓ Tersalin</span></span>
+          </div>
+          <div class="bank-detail-row">
+            <span class="bank-name">a.n.</span>
+            <span style="color: var(--cream);">Aditya Rizky Ferdian</span>
+          </div>
+        </div>
+
+        <div class="bank-details" id="gopayDetails">
+          <h4 style="margin-bottom: 12px; font-size: 0.95rem; color: var(--primary);">📱 Gopay:</h4>
+          <div class="bank-detail-row">
+            <span class="bank-name">Gopay</span>
+            <span class="bank-number" onclick="copyToClipboard('089514830908', this)"
+              title="Klik untuk copy">089514830908 <span class="copy-tooltip">✓ Tersalin</span></span>
+          </div>
+          <div class="bank-detail-row">
+            <span class="bank-name">a.n.</span>
+            <span style="color: var(--cream);">Aditya Rizky Ferdian</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Order Summary -->
+      <div class="checkout-summary" id="checkoutSummary">
+        <!-- Filled by JS -->
+      </div>
+
+      <!-- Buttons -->
+      <div class="checkout-btns">
+        <button class="btn-cancel" onclick="closeCheckout()">
+          <i class="fas fa-arrow-left"></i> Kembali
+        </button>
+        <button class="btn-whatsapp" onclick="confirmOrder()">
+          <i class="fab fa-whatsapp"></i> Konfirmasi via WhatsApp
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== TOAST ========== -->
+  <div class="toast" id="toast">
+    <i class="fas fa-check-circle"></i>
+    <span id="toastMessage">Produk ditambahkan ke keranjang!</span>
+  </div>
+
+  <!-- ========== WhatsApp Float ========== -->
+  <a href="https://wa.me/6289514830908?text=Halo%20Ayla%20Store!%20%F0%9F%91%8B%20Saya%20ingin%20bertanya%20tentang%20produk%20camilan%20Anda."
+    class="wa-float" target="_blank" title="Chat WhatsApp">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <path
+        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+    </svg>
+  </a>
+
+  <!-- Scripts -->
+  <script src="js/script.js"></script>
+</body>
+
+</html>
