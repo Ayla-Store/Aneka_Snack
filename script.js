@@ -12,7 +12,7 @@ const products = [
     price: 13000,
     weight: '200g',
     desc: 'Kripik usus ayam renyah dan gurih Cap Dua Bersaudara. Cocok untuk teman makan atau camilan sehari-hari.',
-    image: 'images/product-kripik-usus.jpg',
+    image: 'product-kripik-usus.jpg',
     rating: 4.9
   },
   {
@@ -22,7 +22,7 @@ const products = [
     price: 13000,
     weight: '2000g',
     desc: 'Keripik tempe sagu renyah dan gurih Dua Bersaudara. Terbuat dari tempe pilihan dengan tepung sagu berkualitas.',
-    image: 'images/product-tempe-sagu.jpg',
+    image: 'product-tempe-sagu.jpg',
     rating: 4.8
   },
   {
@@ -32,7 +32,7 @@ const products = [
     price: 13000,
     weight: '200g',
     desc: 'Krupuk ikan asli dengan cita rasa laut yang gurih. Renyah sempurna, cocok untuk teman makan.',
-    image: 'images/product-2.jpg',
+    image: 'product-2.jpg',
     rating: 4.9
   },
   {
@@ -42,7 +42,7 @@ const products = [
     price: 13000,
     weight: '200g',
     desc: 'Aneka camilan pedas Dua Bersaudara dengan bumbu balado yang bikin nagih. Enak dan gurih!',
-    image: 'images/product-aneka-camilan-pedas.jpg',
+    image: 'product-aneka-camilan-pedas.jpg',
     rating: 4.9
   },
   {
@@ -52,7 +52,7 @@ const products = [
     price: 13000,
     weight: '200g',
     desc: 'Aneka camilan pastel gurih Dua Bersaudara. Renyah di luar, lembut di dalam. Enak dan gurih!',
-    image: 'images/product-aneka-camilan-pastel.jpg',
+    image: 'product-aneka-camilan-pastel.jpg',
     rating: 4.8
   },
   {
@@ -62,7 +62,7 @@ const products = [
     price: 13000,
     weight: '200g',
     desc: 'Aneka camilan gulung renyah Dua Bersaudara. Bentuk unik dengan rasa gurih yang bikin nagih!',
-    image: 'images/product-camilan-gulung.jpg',
+    image: 'product-camilan-gulung.jpg',
     rating: 4.8
   },
   {
@@ -72,7 +72,7 @@ const products = [
     price: 13000,
     weight: '200g',
     desc: 'Keripik singkong balado pedas gurih Dua Bersaudara. Renyah dengan bumbu balado yang meresap sempurna!',
-    image: 'images/product-keripik-balado.jpg',
+    image: 'product-keripik-balado.jpg',
     rating: 4.9
   },
   {
@@ -82,7 +82,7 @@ const products = [
     price: 13000,
     weight: '200g',
     desc: 'Kerupuk warna-warni aneka bentuk Dua Bersaudara. Favorit anak-anak dan keluarga, enak dan gurih!',
-    image: 'images/product-kerupuk-warna-warni.jpg',
+    image: 'product-kerupuk-warna-warni.jpg',
     rating: 4.7
   },
   {
@@ -92,7 +92,7 @@ const products = [
     price: 13000,
     weight: '200g',
     desc: 'Kerupuk bulat putih Dua Bersaudara. Renyah dan ringan, cocok untuk camilan sehari-hari!',
-    image: 'images/product-kerupuk-bulat.jpg',
+    image: 'product-kerupuk-bulat.jpg',
     rating: 4.8
   }
 ];
@@ -528,3 +528,4 @@ document.addEventListener('keydown', (e) => {
     }
   }
 });
+
